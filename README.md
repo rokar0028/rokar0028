@@ -16,6 +16,6 @@ B.Tech in Computer Science & Engineering · Graduating in 2027
 
 Python · FastAPI · REST APIs · PostgreSQL · pgvector · Docker Compose · pytest · GitHub Actions · Playwright
 
-## Find me
+## Contact
 
-[GitHub profile](https://github.com/rokar0028)
+[Email](mailto:kartikagrawal2803@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kartik-agrawal-1b9124310/) · [GitHub](https://github.com/rokar0028)
